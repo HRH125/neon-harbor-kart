@@ -1,8 +1,12 @@
 # Neon Harbor Kart
 
+[![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/HRH125/neon-harbor-kart/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/HRH125/neon-harbor-kart/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
 An original kart racer built for the make.fun bounty
 **“Make the best kart racer game”** ($100 in USDC, 50 places paid).
-Bounty: https://make.fun/bounty/best-kart-racer-game-20261222-1600
+Bounty: [Make the best kart racer game](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 Dusk falls on a little harbor town. Eight karts line up on the grid,
 three laps around the water, item crates on the racing line, peel
